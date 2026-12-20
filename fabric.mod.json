@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "dexter",
+  "version": "${version}",
+  "name": "Dexter Client",
+  "description": "Dexter client: glass ClickGUI, HUD, main menu, modules.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.dexter.DexterClient"] },
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
